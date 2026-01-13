@@ -1,0 +1,10 @@
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+include .env.example
+recursive-include trend_stock *.py
+recursive-include templates *
+recursive-include config *.yml *.yaml
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]

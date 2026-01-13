@@ -1,0 +1,36 @@
+# Cursor IDE ignore file
+# Similar to .gitignore but for Cursor IDE
+
+# Results and cache
+results/
+cache/
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archive
+archive/
+
+# Logs
+*.log
+logs/
